@@ -1,0 +1,30 @@
+[project]
+name = "mushaf-reels"
+version = "0.1.0"
+description = "Generate Quranic videos automatically from a Termux-hosted browser dashboard."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "MushafReels"}]
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "httpx>=0.27.0",
+    "sqlmodel>=0.0.22",
+    "python-multipart>=0.0.12",
+    "pillow>=10.4.0",
+    "arabic-reshaper>=3.0.0",
+    "python-bidi>=0.4.2",
+    "aiofiles>=24.1.0",
+    "pydantic>=2.9.0",
+]
+
+[project.scripts]
+mushaf-reels = "app.main:run"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]

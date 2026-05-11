@@ -1,0 +1,51 @@
+/* MushafReels — Light Modern Design System */
+
+[x-cloak] { display: none !important; }
+
+html, body {
+  background-color: #FBFAF6;
+  font-feature-settings: "kern", "calt";
+}
+
+/* RTL fixes */
+input, select, textarea { text-align: right; }
+.font-latin, input[type=number], input[type=range] { direction: ltr; text-align: left; }
+
+input[type=range] {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 8px;
+  background: #ECE9E2;
+  border-radius: 999px;
+  outline: none;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #4F9762;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  cursor: pointer;
+}
+input[type=range]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #4F9762;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  cursor: pointer;
+}
+
+/* Soft scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #D8D4CB; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #B8B3A6; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Animations */
+@keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.animate-fade-up { animation: fade-up 0.4s cubic-bezier(0.16,1,0.3,1) both; }
