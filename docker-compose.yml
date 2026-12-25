@@ -1,0 +1,10 @@
+services:
+  mushaf-reels:
+    build: .
+    ports:
+      - "8765:8765"
+    volumes:
+      - mushaf-data:/data
+    restart: unless-stopped
+volumes:
+  mushaf-data:
